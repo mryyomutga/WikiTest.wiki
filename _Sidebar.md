@@ -1,1 +1,1 @@
-[編集](https://github.com/mryyomutga/WikiTest.wiki.git/_Sidebar/_edit)
+[編集](https://github.com/mryyomutga/WikiTest/wiki/_Sidebar/_edit)
